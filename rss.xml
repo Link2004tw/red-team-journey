@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title><![CDATA[red-team-journey]]></title>
+    <description><![CDATA[Web hacking first, then networks and Active Directory, then AWS attacks. Labs, writeups, and my own tools — built as I go.]]></description>
+    <link>https://linktw626.github.io/red-team-journey/</link>
+    <atom:link href="https://linktw626.github.io/red-team-journey/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    
+  <item>
+    <title><![CDATA[Example Writeup (replace with a real one)]]></title>
+    <description><![CDATA[Example Writeup (replace with a real one) on portswigger (easy)]]></description>
+    <link>https://linktw626.github.io/red-team-journey/writeups/example-writeup.md/</link>
+    <guid isPermaLink="false">https://linktw626.github.io/red-team-journey/writeups/example-writeup.md/</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+
+  <item>
+    <title><![CDATA[Defensive Security Intro]]></title>
+    <description><![CDATA[Defensive Security Intro on tryhackme (easy)]]></description>
+    <link>https://linktw626.github.io/red-team-journey/writeups/thm-defensive-security-intro.md/</link>
+    <guid isPermaLink="false">https://linktw626.github.io/red-team-journey/writeups/thm-defensive-security-intro.md/</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+
+  <item>
+    <title><![CDATA[Offensive Security Intro]]></title>
+    <description><![CDATA[Offensive Security Intro on tryhackme (easy)]]></description>
+    <link>https://linktw626.github.io/red-team-journey/writeups/thm-offensive-security-intro.md/</link>
+    <guid isPermaLink="false">https://linktw626.github.io/red-team-journey/writeups/thm-offensive-security-intro.md/</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+
+  </channel>
+</rss>
