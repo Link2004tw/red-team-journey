@@ -7,7 +7,7 @@ import { SITE } from '../config';
 <BaseLayout title="Home" description={SITE.description}>
   <h1>{SITE.title}</h1>
   <p style="color:#a6a8aa">{SITE.subtitle}</p>
-  <p>
+  <p class="lead">
     A public log of my 2027 red team roadmap: web hacking first, then networks
     and Active Directory, then AWS attacks. Labs, writeups, and my own tools —
     built as I go.
@@ -15,68 +15,78 @@ import { SITE } from '../config';
 
   <StatsStrip />
 
-  <h2>Roadmap</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>When</th>
-        <th>Focus</th>
-        <th>Done when</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Jan</td>
-        <td>Foundations: TryHackMe Cyber Security 101, networking, HTTP</td>
-        <td>Explain a full TCP/HTTP exchange, scan a box with Nmap</td>
-      </tr>
-      <tr>
-        <td>Feb–Mar</td>
-        <td>Web: PortSwigger Apprentice labs (SQLi, XSS, access control, auth, SSRF)</td>
-        <td>Labs solved, 4 writeups published</td>
-      </tr>
-      <tr>
-        <td>Apr</td>
-        <td>AWS Cloud Practitioner (CLF-C02)</td>
-        <td>Exam passed</td>
-      </tr>
-      <tr>
-        <td>May–Jun</td>
-        <td>TryHackMe Jr Penetration Tester, first HTB machines, privilege escalation</td>
-        <td>10 machines rooted</td>
-      </tr>
-      <tr>
-        <td>Jul</td>
-        <td>eJPT exam</td>
-        <td>Certified</td>
-      </tr>
-      <tr>
-        <td>Aug</td>
-        <td>Active Directory: HTB Academy modules and lab rooms</td>
-        <td>Low-priv user → domain admin in a lab</td>
-      </tr>
-      <tr>
-        <td>Sep–Oct</td>
-        <td>AWS Solutions Architect Associate (SAA-C03)</td>
-        <td>Exam passed</td>
-      </tr>
-      <tr>
-        <td>Nov–Dec</td>
-        <td>AWS red teaming: flaws.cloud, flaws2.cloud, CloudGoat, Pacu</td>
-        <td>5 CloudGoat scenarios written up</td>
-      </tr>
-    </tbody>
-  </table>
+  <section class="section">
+    <div class="section-title">
+      <span class="badge">roadmap</span>
+      <h2 style="margin:0">Roadmap</h2>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>When</th>
+          <th>Focus</th>
+          <th>Done when</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Jan</td>
+          <td>Foundations: TryHackMe Cyber Security 101, networking, HTTP</td>
+          <td>Explain a full TCP/HTTP exchange, scan a box with Nmap</td>
+        </tr>
+        <tr>
+          <td>Feb–Mar</td>
+          <td>Web: PortSwigger Apprentice labs (SQLi, XSS, access control, auth, SSRF)</td>
+          <td>Labs solved, 4 writeups published</td>
+        </tr>
+        <tr>
+          <td>Apr</td>
+          <td>AWS Cloud Practitioner (CLF-C02)</td>
+          <td>Exam passed</td>
+        </tr>
+        <tr>
+          <td>May–Jun</td>
+          <td>TryHackMe Jr Penetration Tester, first HTB machines, privilege escalation</td>
+          <td>10 machines rooted</td>
+        </tr>
+        <tr>
+          <td>Jul</td>
+          <td>eJPT exam</td>
+          <td>Certified</td>
+        </tr>
+        <tr>
+          <td>Aug</td>
+          <td>Active Directory: HTB Academy modules and lab rooms</td>
+          <td>Low-priv user → domain admin in a lab</td>
+        </tr>
+        <tr>
+          <td>Sep–Oct</td>
+          <td>AWS Solutions Architect Associate (SAA-C03)</td>
+          <td>Exam passed</td>
+        </tr>
+        <tr>
+          <td>Nov–Dec</td>
+          <td>AWS red teaming: flaws.cloud, flaws2.cloud, CloudGoat, Pacu</td>
+          <td>5 CloudGoat scenarios written up</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
 
-  <h2>Latest writeups</h2>
-  <p style="color:#737373;font-size:0.9rem">
-    Publish a writeup with <code>status: published</code> in
-    <code>src/content/writeups/</code> and it appears here.
-  </p>
+  <section class="section">
+    <div class="section-title">
+      <span class="badge">writeups</span>
+      <h2 style="margin:0">Latest writeups</h2>
+    </div>
+    <p class="lead">
+      Publish a writeup with <code>status: published</code> in
+      <code>src/content/writeups/</code> and it appears here.
+    </p>
+  </section>
 </BaseLayout>
 
 <style>
   table {
-    margin-bottom: 2rem;
+    margin-bottom: 0;
   }
 </style>

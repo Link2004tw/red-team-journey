@@ -19,25 +19,27 @@ const { data, body } = writeup;
   <article>
     <header>
       <h1>{data.title}</h1>
-      <p style="color:#737373;font-size:0.9rem;margin-bottom:1rem">
-        {data.platform} ·
-        {data.difficulty} ·
-        {data.date.toLocaleDateString(undefined, {
+      <div class="meta">
+        <span class="badge">{data.platform}</span>
+        <span class="badge" style="border-color:#f472b6;color:#f472b6">
+          {data.difficulty}
+        </span>
+        <span style="color:#737682">{data.date.toLocaleDateString(undefined, {
           year: 'numeric',
           month: 'long',
           day: 'numeric',
-        })}
-      </p>
-      <p style="color:#5a5d61;font-size:0.8rem">
-        Status: {data.status} ·
-        Tags: {data.tags.join(', ')}
-      </p>
+        })}</span>
+      </div>
+      {data.tags && data.tags.length > 0 ? (
+        <div style="margin-top:0.75rem">
+          {data.tags.map((tag) => (
+            <span class="tag-chip">{tag}</span>
+          ))}
+        </div>
+      ) : null}
     </header>
-    <div
-      style="color:#e8eaed"
-      set:html={body}
-    ></div>
-    <p style="margin-top:2rem;color:#737373;font-size:0.85rem">
+    <div style="color:#e7ecf2" set:html={body}></div>
+    <p style="margin-top:2.5rem;color:#737682;font-size:0.85rem">
       <a href={`${BASE}writeups/`}>← Back to writeups</a>
     </p>
   </article>
@@ -45,21 +47,30 @@ const { data, body } = writeup;
 
 <style>
   article h1 {
-    font-size: 1.6rem;
-    margin-bottom: 0.25rem;
+    font-size: 1.7rem;
+    margin-bottom: 0.75rem;
   }
   article h2 {
-    font-size: 1.25rem;
-    margin-top: 2rem;
+    font-size: 1.3rem;
+    margin-top: 2.25rem;
+  }
+  article h3 {
+    font-size: 1.1rem;
+    margin-top: 1.75rem;
   }
   article p {
-    margin-bottom: 1rem;
+    margin-bottom: 1.1rem;
+    color: #c6c8d1;
   }
   article ul,
   article ol {
-    margin-bottom: 1rem;
+    margin-bottom: 1.1rem;
+    margin-left: 1.5rem;
   }
   article pre {
-    margin: 1rem 0;
+    margin: 1.25rem 0;
+  }
+  article blockquote {
+    margin: 1.5rem 0;
   }
 </style>

@@ -5,40 +5,91 @@ interface Props {
 }
 const { entry, href } = Astro.props;
 const { data } = entry;
+
+const dateStr = data.date.toLocaleDateString(undefined, {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+});
 ---
 
 <article class="card">
   <h3><a href={href}>{data.title}</a></h3>
-  <p style="margin:0.25rem 0 0.5rem;color:#737373">
-    {data.platform} ·
-    {data.difficulty} ·
-    {data.date.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })}
-  </p>
-  <span
-    class="status"
-    style="display:inline-block;font-size:0.7rem;padding:0.15rem 0.5rem;border-radius:4px;border:1px solid #1f232a;color:#737373"
-  >
-    {data.status}
-  </span>
+  <div class="meta">
+    <span class="badge">{data.platform}</span>
+    <span class="badge" style="border-color:#f472b6;color:#f472b6">
+      {data.difficulty}
+    </span>
+    <span style="color:#737682">{dateStr}</span>
+  </div>
+  {data.tags && data.tags.length > 0 ? (
+    <div style="margin-top:0.6rem">
+      {data.tags.map((tag) => (
+        <span class="tag-chip">{tag}</span>
+      ))}
+    </div>
+  ) : null}
 </article>
 
 <style>
   .card {
-    border: 1px solid #1f232a;
-    border-radius: 8px;
-    padding: 1rem;
+    border: 1px solid #21242e;
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
     margin-bottom: 1rem;
-    background: #111318;
+    background: #111319;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .card:hover {
+    border-color: #7ee787;
+    transform: translateY(-2px);
   }
   .card h3 {
-    margin: 0 0 0.25rem;
-    font-size: 1.1rem;
+    margin: 0 0 0.75rem;
+    font-size: 1.15rem;
+    font-weight: 600;
   }
   .card h3 a {
-    color: #c5c6c7;
+    color: #e7ecf2;
     border-bottom: none;
   }
   .card h3 a:hover {
     color: #7ee787;
+  }
+  .meta {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #1f222a;
+  }
+  .meta span:last-child {
+    color: #737682;
+    font-size: 0.8rem;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #21242e;
+    color: #7ee787;
+    background: #0f1117;
+  }
+  .tag-chip {
+    display: inline-block;
+    font-size: 0.68rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #21242e;
+    color: #a6a8b2;
+    margin-right: 0.4rem;
+    margin-bottom: 0.4rem;
+    background: #111319;
   }
 </style>

@@ -15,7 +15,7 @@ const byPlatform = Object.groupBy(published, (w) => w.data.platform);
 
 <BaseLayout title="Writeups" description="Published lab and machine writeups">
   <h1>Writeups</h1>
-  <p style="color:#a6a8aa">
+  <p class="lead">
     Labs and machines I’ve solved. Only retired machines and labs that allow
     publishing are included — nothing from active boxes, and never flags,
     passwords, keys, or VPN files.
@@ -28,11 +28,14 @@ const byPlatform = Object.groupBy(published, (w) => w.data.platform);
   ) : (
     <>
       {Object.entries(byPlatform).map(([platform, items]) => (
-        <section>
-          <h2>
-            {platform.charAt(0).toUpperCase() + platform.slice(1)}
-          </h2>
-          <ul style="list-style:none;padding:0">
+        <section class="section">
+          <div class="section-title">
+            <span class="badge">{platform}</span>
+            <h2 style="margin:0">
+              {platform.charAt(0).toUpperCase() + platform.slice(1)}
+            </h2>
+          </div>
+          <ul style="list-style:none;padding:0;margin:0">
             {items.map((entry) => (
               <li>
                 <WriteupCard entry={entry} href={`${BASE}writeups/${entry.id}/`} />
@@ -44,7 +47,7 @@ const byPlatform = Object.groupBy(published, (w) => w.data.platform);
     </>
   )}
 
-  <p style="color:#737373;font-size:0.9rem;margin-top:2rem">
+  <p style="color:#737373;font-size:0.85rem;margin-top:2.5rem">
     New writeups start as drafts (<code>status: draft</code>). Flip to
     <code>status: published</code> once the Vuln Report Kit secret scan passes
     and you’re ready to share.
@@ -52,7 +55,7 @@ const byPlatform = Object.groupBy(published, (w) => w.data.platform);
 </BaseLayout>
 
 <style>
-  section {
-    margin-bottom: 2rem;
+  section.section {
+    margin-bottom: 2.5rem;
   }
 </style>
