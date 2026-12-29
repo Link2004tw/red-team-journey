@@ -2,20 +2,22 @@
 
 A public log of my 2027 red team roadmap: web hacking first, then networks and Active Directory, then AWS attacks. Built as I go — labs, writeups, and my own tools.
 
-For the full plan, see the [Red Team Roadmap 2027](../Red%20Team%20Roadmap%202027.md).
+The full month-by-month plan is in my "Red Team Roadmap 2027" notes.
 
 ## Progress
 
-| Month | Focus | Done when | Status |
-| --- | --- | --- | --- |
-| Jan | Foundations: TryHackMe Cyber Security 101, networking, HTTP | Explain a full TCP/HTTP exchange, scan a box with Nmap | ⬜ |
-| Feb–Mar | Web: PortSwigger Apprentice labs (SQLi, XSS, access control, auth, SSRF) | Labs solved, 4 writeups published | ⬜ |
-| Apr | AWS Cloud Practitioner (CLF-C02) | Exam passed | ⬜ |
-| May–Jun | TryHackMe Jr Penetration Tester, first HTB machines, privesc | 10 machines rooted | ⬜ |
-| Jul | eJPT exam | Certified | ⬜ |
-| Aug | Active Directory: HTB Academy modules and lab rooms | Low-priv user → domain admin in a lab | ⬜ |
-| Sep–Oct | AWS Solutions Architect Associate (SAA-C03) | Exam passed | ⬜ |
-| Nov–Dec | AWS red teaming: flaws.cloud, flaws2.cloud, CloudGoat, Pacu | 5 CloudGoat scenarios written up | ⬜ |
+Live progress is tracked in my Obsidian vault with TaskNotes: a kanban grouped by roadmap phase, plus a daily check list driven by my weekly study routine. The plan itself:
+
+| Month | Focus | Done when |
+| --- | --- | --- |
+| Jan | Foundations: TryHackMe Cyber Security 101, networking, HTTP | Explain a full TCP/HTTP exchange, scan a box with Nmap |
+| Feb–Mar | Web: PortSwigger Apprentice labs (SQLi, XSS, access control, auth, SSRF) | Labs solved, 4 writeups published |
+| Apr | AWS Cloud Practitioner (CLF-C02) | Exam passed |
+| May–Jun | TryHackMe Jr Penetration Tester, first HTB machines, privesc | 10 machines rooted |
+| Jul | eJPT exam | Certified |
+| Aug | Active Directory: HTB Academy modules and lab rooms | Low-priv user → domain admin in a lab |
+| Sep–Oct | AWS Solutions Architect Associate (SAA-C03) | Exam passed |
+| Nov–Dec | AWS red teaming: flaws.cloud, flaws2.cloud, CloudGoat, Pacu | 5 CloudGoat scenarios written up |
 
 ## Profiles
 
