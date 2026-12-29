@@ -1,27 +1,38 @@
 ---
-import { SITE } from '../config';
+import { BASE, SITE } from '../config';
 ---
 
 <footer>
-  <p>
-    {SITE.author} · {new Date().getFullYear()} · Built with Astro ·
-    <a href={SITE.github}>View source</a>
-  </p>
-  <p style="font-size:0.8rem;color:#5a5d61">
-    Labs and authorized systems only. No flags, passwords, keys, or VPN files
-    are published. Retired machines and labs that allow it only.
-  </p>
+  <div class="footer-inner">
+    <p>
+      {SITE.author} · {new Date().getFullYear()} · Built with Astro ·
+      <a href={`${BASE}profile`}>Profile</a> ·
+      <a href={SITE.github} target="_blank" rel="noopener noreferrer">View source</a>
+    </p>
+    <p class="disclaimer">
+      Labs and authorized systems only. No flags, passwords, keys, or VPN files
+      are published. Retired machines and labs that allow it only.
+    </p>
+  </div>
 </footer>
 
 <style>
   footer {
-    border-top: 1px solid #1f232a;
+    border-top: 1px solid #21242e;
     padding: 2rem 0 1rem;
-    color: #5a5d61;
     font-size: 0.85rem;
+  }
+  .footer-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1rem;
   }
   footer p {
     margin: 0 0 0.75rem;
-    color: #737373;
+    color: #737682;
+  }
+  .disclaimer {
+    font-size: 0.8rem;
+    color: #5a5d66;
   }
 </style>

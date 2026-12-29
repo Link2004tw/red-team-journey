@@ -3,33 +3,41 @@ import { BASE, SITE } from '../config';
 ---
 
 <nav>
-  <a href={BASE}>{SITE.title}</a>
-  <a href={`${BASE}writeups`}>Writeups</a>
-  <a href={`${BASE}tools`}>Tools</a>
-  <a href={`${BASE}about`}>About</a>
-  <a href={`${BASE}rss.xml`} aria-label="RSS feed" style="border:none">RSS</a>
-  <a
-    href={SITE.github}
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="GitHub repo"
-    style="border:none;margin-left:auto"
-  >
-    GitHub
-  </a>
+  <div class="nav-inner">
+    <a href={BASE}>{SITE.title}</a>
+    <a href={`${BASE}writeups`}>Writeups</a>
+    <a href={`${BASE}tools`}>Tools</a>
+    <a href={`${BASE}profile`}>Profile</a>
+    <a href={`${BASE}about`}>About</a>
+    <a href={`${BASE}rss.xml`} aria-label="RSS feed" style="border:none">RSS</a>
+    <a
+      href={SITE.github}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="GitHub repo"
+      style="border:none;margin-left:auto"
+    >
+      GitHub
+    </a>
+  </div>
 </nav>
 
 <style>
   nav {
-    border-bottom: 1px solid #1f232a;
+    border-bottom: 1px solid #21242e;
     padding: 1rem 0;
     position: sticky;
     top: 0;
-    background: #0b0c10;
+    background: #0d0e12;
     z-index: 10;
   }
+  .nav-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
   nav a {
-    color: #a6a8aa;
+    color: #a6a8b2;
     font-size: 0.85rem;
     margin-right: 1.5rem;
     border-bottom: 1px solid transparent;
@@ -41,5 +49,11 @@ import { BASE, SITE } from '../config';
   }
   nav a:last-child {
     margin-right: 0;
+  }
+  @media (max-width: 640px) {
+    nav a {
+      margin-right: 0.9rem;
+      font-size: 0.8rem;
+    }
   }
 </style>
