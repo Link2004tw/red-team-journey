@@ -23,3 +23,4 @@ Future additions to the red-team-journey website (`site/`).
 ## Notes
 
 Content stays in `red-team-journey/` (writeups/, tools/) — the site reads from `site/src/content/`. Keep `private/` out of tracked files; it's gitignored and excluded at build time.
+# Trigger rebuild Tue Dec 29 06:36:57 PM EET 2026
