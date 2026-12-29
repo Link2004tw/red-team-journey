@@ -1,8 +1,10 @@
 ---
 title: Name
+type: writeup
 platform: portswigger | hackthebox | tryhackme | cloudgoat
 machine: lab-or-machine-name
 difficulty: easy | medium | hard | insider
+phase: Jan | Feb-Mar | Apr | May-Jun | Jul | Aug | Sep-Oct | Nov-Dec
 date: YYYY-MM-DD
 tags:
   - writeups

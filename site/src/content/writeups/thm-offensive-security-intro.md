@@ -1,8 +1,10 @@
 ---
 title: Offensive Security Intro
+type: writeup
 platform: tryhackme
 machine: offensive-security-intro
 difficulty: easy
+phase: Jan
 date: 2026-12-29
 tags:
   - writeups

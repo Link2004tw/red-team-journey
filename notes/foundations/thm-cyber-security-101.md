@@ -1,4 +1,7 @@
 ---
+type: note
+phase: Jan
+topic: foundations
 tags:
   - foundations
   - tryhackme
