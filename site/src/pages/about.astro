@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config';
+---
+
+<BaseLayout title="About" description="About this site, the roadmap, and the rules I follow">
+  <h1>About</h1>
+  <p>{SITE.description}</p>
+
+  <h2>Profiles</h2>
+  <ul>
+    <li>
+      TryHackMe:
+      <a href="https://tryhackme.com/p/linktw626" target="_blank" rel="noopener noreferrer">linktw626</a>
+    </li>
+    <li>
+      Hack The Box:
+      <span>linktw626 <em>(profile URL TBD)</em></span>
+    </li>
+    <li>
+      PortSwigger Web Security Academy:
+      <a href="https://portswigger.net/researchers/link626" target="_blank" rel="noopener noreferrer">link626</a>
+    </li>
+  </ul>
+
+  <h2>Rules</h2>
+  <ul>
+    <li>Labs and authorized systems only.</li>
+    <li>No flags, passwords, keys, or VPN files in tracked files.</li>
+    <li>Publish only retired machines and labs that allow it.</li>
+    <li>Writeups start as drafts; only <code>status: published</code> renders on the site.</li>
+    <li>CI runs a secret scan before every deploy — a failed scan blocks deployment.</li>
+  </ul>
+
+  <h2>Roadmap</h2>
+  <p>
+    The full month-by-month plan lives in the{' '}
+    <a href={SITE.github}>Red Team Roadmap 2027</a> notes. Progress is tracked
+    in Obsidian with TaskNotes and summarized here.
+  </p>
+
+  <p style="margin-top:2rem;color:#5a5d61;font-size:0.85rem">
+    Built with <a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a> ·
+    <a href={SITE.github} target="_blank" rel="noopener noreferrer">View source on GitHub</a>
+  </p>
+</BaseLayout>

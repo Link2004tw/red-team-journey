@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../config';
+
+const allTools = await getCollection('tools');
+const published = allTools.filter((t) => t.data.status === 'published');
+---
+
+<BaseLayout title="Tools" description="My own red team scripts">
+  <h1>Tools</h1>
+  <p style="color:#a6a8aa">My own scripts, each with a README in the repo.</p>
+
+  {published.length === 0 ? (
+    <p style="color:#737373">No published tools yet.</p>
+  ) : (
+    <ul style="list-style:none;padding:0">
+      {published.map((t) => {
+        const { data } = t;
+        const repoUrl = `${SITE.github}/blob/main/tools/${data.repoPath}/README.md`;
+        return (
+          <li style="margin-bottom:1.5rem;border-bottom:1px solid #1f232a;padding-bottom:1rem">
+            <h3 style="margin:0 0 0.25rem">
+              <a href={repoUrl} target="_blank" rel="noopener noreferrer">
+                {data.title}
+              </a>
+            </h3>
+            <p style="margin:0.25rem 0;color:#a6a8aa">{data.description}</p>
+            <p style="margin:0.25rem 0;font-size:0.85rem;color:#737373">
+              Category: {data.category}
+            </p>
+          </li>
+        );
+      })}
+    </ul>
+  )}
+</BaseLayout>

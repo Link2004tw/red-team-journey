@@ -1,0 +1,45 @@
+---
+import { BASE, SITE } from '../config';
+---
+
+<nav>
+  <a href={BASE}>{SITE.title}</a>
+  <a href={`${BASE}writeups`}>Writeups</a>
+  <a href={`${BASE}tools`}>Tools</a>
+  <a href={`${BASE}about`}>About</a>
+  <a href={`${BASE}rss.xml`} aria-label="RSS feed" style="border:none">RSS</a>
+  <a
+    href={SITE.github}
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GitHub repo"
+    style="border:none;margin-left:auto"
+  >
+    GitHub
+  </a>
+</nav>
+
+<style>
+  nav {
+    border-bottom: 1px solid #1f232a;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    background: #0b0c10;
+    z-index: 10;
+  }
+  nav a {
+    color: #a6a8aa;
+    font-size: 0.85rem;
+    margin-right: 1.5rem;
+    border-bottom: 1px solid transparent;
+  }
+  nav a:hover,
+  nav a[aria-current='page'] {
+    color: #7ee787;
+    border-bottom-color: #7ee787;
+  }
+  nav a:last-child {
+    margin-right: 0;
+  }
+</style>

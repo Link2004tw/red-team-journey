@@ -1,0 +1,44 @@
+---
+interface Props {
+  entry: import('astro:content').CollectionEntry<'writeups'>;
+  href: string;
+}
+const { entry, href } = Astro.props;
+const { data } = entry;
+---
+
+<article class="card">
+  <h3><a href={href}>{data.title}</a></h3>
+  <p style="margin:0.25rem 0 0.5rem;color:#737373">
+    {data.platform} ·
+    {data.difficulty} ·
+    {data.date.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })}
+  </p>
+  <span
+    class="status"
+    style="display:inline-block;font-size:0.7rem;padding:0.15rem 0.5rem;border-radius:4px;border:1px solid #1f232a;color:#737373"
+  >
+    {data.status}
+  </span>
+</article>
+
+<style>
+  .card {
+    border: 1px solid #1f232a;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #111318;
+  }
+  .card h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+  }
+  .card h3 a {
+    color: #c5c6c7;
+    border-bottom: none;
+  }
+  .card h3 a:hover {
+    color: #7ee787;
+  }
+</style>

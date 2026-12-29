@@ -1,0 +1,27 @@
+---
+import { SITE } from '../config';
+---
+
+<footer>
+  <p>
+    {SITE.author} · {new Date().getFullYear()} · Built with Astro ·
+    <a href={SITE.github}>View source</a>
+  </p>
+  <p style="font-size:0.8rem;color:#5a5d61">
+    Labs and authorized systems only. No flags, passwords, keys, or VPN files
+    are published. Retired machines and labs that allow it only.
+  </p>
+</footer>
+
+<style>
+  footer {
+    border-top: 1px solid #1f232a;
+    padding: 2rem 0 1rem;
+    color: #5a5d61;
+    font-size: 0.85rem;
+  }
+  footer p {
+    margin: 0 0 0.75rem;
+    color: #737373;
+  }
+</style>

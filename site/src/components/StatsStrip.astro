@@ -1,0 +1,64 @@
+---
+import { getCollection } from 'astro:content';
+
+const writeups = await getCollection('writeups');
+const tools = await getCollection('tools');
+
+const publishedWriteups = writeups.filter((w) => w.data.status === 'published');
+const publishedTools = tools.filter((t) => t.data.status === 'published');
+
+const platforms = new Set(publishedWriteups.map((w) => w.data.platform));
+---
+
+<details class="stats">
+  <summary>Progress</summary>
+  <div class="stat">
+    <div class="value">{publishedWriteups.length}</div>
+    <div class="label">writeups published</div>
+  </div>
+  <div class="stat">
+    <div class="value">{publishedTools.length}</div>
+    <div class="label">tools</div>
+  </div>
+  <div class="stat">
+    <div class="value">{platforms.size}</div>
+    <div class="label">platforms</div>
+  </div>
+</details>
+
+<style>
+  details.stats {
+    border: 1px solid #1f232a;
+    border-radius: 8px;
+    background: #111318;
+    padding: 1rem;
+    margin: 1.5rem 0;
+  }
+  summary {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #7ee787;
+    list-style: none;
+    cursor: pointer;
+    padding: 0.25rem 0;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  .stat {
+    display: inline-block;
+    margin-right: 1.5rem;
+    margin-top: 0.5rem;
+  }
+  .value {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #e8eaed;
+  }
+  .label {
+    font-size: 0.7rem;
+    color: #737373;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+</style>

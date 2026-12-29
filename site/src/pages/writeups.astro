@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StatsStrip from '../components/StatsStrip.astro';
+import { getCollection } from 'astro:content';
+import WriteupCard from '../components/WriteupCard.astro';
+import { BASE } from '../config';
+
+const writeups = await getCollection('writeups');
+const published = writeups
+  .filter((w) => w.data.status === 'published')
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const byPlatform = Object.groupBy(published, (w) => w.data.platform);
+---
+
+<BaseLayout title="Writeups" description="Published lab and machine writeups">
+  <h1>Writeups</h1>
+  <p style="color:#a6a8aa">
+    Labs and machines I’ve solved. Only retired machines and labs that allow
+    publishing are included — nothing from active boxes, and never flags,
+    passwords, keys, or VPN files.
+  </p>
+
+  <StatsStrip />
+
+  {published.length === 0 ? (
+    <p style="color:#737373">No published writeups yet. Check back soon.</p>
+  ) : (
+    <>
+      {Object.entries(byPlatform).map(([platform, items]) => (
+        <section>
+          <h2>
+            {platform.charAt(0).toUpperCase() + platform.slice(1)}
+          </h2>
+          <ul style="list-style:none;padding:0">
+            {items.map((entry) => (
+              <li>
+                <WriteupCard entry={entry} href={`${BASE}writeups/${entry.id}/`} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  )}
+
+  <p style="color:#737373;font-size:0.9rem;margin-top:2rem">
+    New writeups start as drafts (<code>status: draft</code>). Flip to
+    <code>status: published</code> once the Vuln Report Kit secret scan passes
+    and you’re ready to share.
+  </p>
+</BaseLayout>
+
+<style>
+  section {
+    margin-bottom: 2rem;
+  }
+</style>
