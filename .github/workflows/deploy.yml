@@ -43,6 +43,10 @@ jobs:
         working-directory: site
         run: npm run build
 
+      - name: Remove symlinks from dist
+        working-directory: site
+        run: find dist -type l -delete 2>/dev/null || true
+
       - name: Upload Pages artifact
         uses: actions/upload-artifact@v4
         with:
