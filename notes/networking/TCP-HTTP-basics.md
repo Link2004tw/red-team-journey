@@ -1,5 +1,6 @@
 ---
 tags:
+  - foundations
   - flashcards
   - networking
 ---
@@ -13,6 +14,7 @@ January goal: explain a full TCP/HTTP exchange and scan a box with Nmap. Review 
 What are the three steps of the TCP three-way handshake? :: SYN, SYN-ACK, ACK
 
 Which side sends the SYN packet, the client or the server? :: The client
+<!--SR:!2027-01-02,4,270-->
 
 What sequence of flags does the server reply with in a handshake? :: SYN + ACK
 
@@ -21,16 +23,19 @@ Which flag ends a TCP connection gracefully? :: FIN
 ## Ports and layers
 
 What layer of the OSI model does TCP operate on? :: Layer 4, the transport layer
+<!--SR:!2026-12-30,1,230-->
 
 What port does HTTPS listen on by default? :: 443
 
 What port does HTTP listen on by default? :: 80
 
 What transport protocol do DNS lookups use by default? :: UDP on port 53 (TCP for zone transfers and large responses)
+<!--SR:!2027-01-02,4,270-->
 
 ## HTTP exchange
 
 Walk through a full HTTP exchange in one sentence. :: The client TCP-connects to the server, sends an HTTP request (method, path, headers, optional body), the server returns a response (status code, headers, body), and the connection is closed or kept alive.
+<!--SR:!2027-01-02,4,270-->
 
 What is the difference between a GET and a POST request? :: GET asks for a resource and has no body; POST sends data in the request body for the server to process.
 

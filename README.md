@@ -1,3 +1,9 @@
+---
+tags:
+  - red-team
+  - roadmap
+---
+
 # red-team-journey
 
 A public log of my 2027 red team roadmap: web hacking first, then networks and Active Directory, then AWS attacks. Built as I go — labs, writeups, and my own tools.
