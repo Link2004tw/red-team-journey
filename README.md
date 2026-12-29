@@ -27,9 +27,9 @@ Live progress is tracked in my Obsidian vault with TaskNotes: a kanban grouped b
 
 ## Profiles
 
-- TryHackMe: _add profile link_
-- Hack The Box: _add profile link_
-- PortSwigger Web Security Academy: _add profile link_
+- TryHackMe: [linktw626](https://tryhackme.com/p/linktw626)
+- Hack The Box: linktw626 *([TODO: verify] grab your profile URL from https://app.hackthebox.com and paste it here)*
+- PortSwigger Web Security Academy: [link626](https://portswigger.net/researchers/link626)
 
 ## Repo layout
 
