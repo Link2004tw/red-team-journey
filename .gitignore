@@ -1,0 +1,15 @@
+# secrets and sensitive material
+.env
+*.ovpn
+*.pem
+*.key
+loot/
+private/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os / editor noise
+.DS_Store
