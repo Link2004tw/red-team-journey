@@ -6,6 +6,6 @@ export const SITE = {
   description:
     'Web hacking first, then networks and Active Directory, then AWS attacks. Labs, writeups, and my own tools — built as I go.',
   author: 'Link',
-  site: 'https://linktw626.github.io/red-team-journey/',
-  github: 'https://github.com/linktw626/red-team-journey',
+  site: 'https://link2004tw.github.io/red-team-journey/',
+  github: 'https://github.com/Link2004tw/red-team-journey',
 };
