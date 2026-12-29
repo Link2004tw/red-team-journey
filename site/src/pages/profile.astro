@@ -1,14 +1,25 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE } from '../config';
+import { BASE, SITE } from '../config';
 ---
 
 <BaseLayout title="Profile" description="Who I am, what I'm learning, and where to find me">
-  <h1>Profile</h1>
-  <p class="lead">
-    I'm Link — a security student working through a self-built 2027 red team
-    roadmap, one lab and one writeup at a time.
-  </p>
+  <header class="profile-header">
+    <img
+      src={`${BASE}avatar.jpeg`}
+      alt="Avatar of Link"
+      width="96"
+      height="96"
+      class="avatar"
+    />
+    <div>
+      <h1>Link</h1>
+      <p class="lead" style="margin-bottom:0">
+        Security student working through a self-built 2027 red team roadmap —
+        one lab and one writeup at a time.
+      </p>
+    </div>
+  </header>
 
   <section class="section">
     <div class="section-title">
@@ -148,5 +159,28 @@ import { SITE } from '../config';
   }
   .backlink {
     margin-top: 2.5rem;
+  }
+  .profile-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .profile-header h1 {
+    margin: 0 0 0.5rem;
+  }
+  .avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 2px solid #21242e;
+    flex-shrink: 0;
+  }
+  @media (max-width: 480px) {
+    .profile-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1rem;
+    }
   }
 </style>
