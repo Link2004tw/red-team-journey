@@ -1,0 +1,36 @@
+---
+title: Windows Fundamentals 2
+type: writeup
+platform: tryhackme
+machine: windows-fundamentals-2
+difficulty: easy
+phase: Jan
+date: 2026-12-31
+tags:
+  - writeups
+  - tryhackme
+  - foundations
+status: published
+---
+
+## Recon
+- Overview of Windows fundamentals concepts covered in the room
+- Key tools and commands introduced
+
+## Vulnerability
+N/A — introductory/fundamentals room
+
+## Exploitation steps
+N/A — fundamentals/conceptual room
+
+## Fix / detection
+- Advanced Windows security concepts
+- Windows permissions and sharing
+- User Account Control (UAC)
+- Basic firewall configuration
+- Run `C:\Windows\System32\control.exe /name Microsoft.Troubleshooting` to open the troubleshooting control panel
+
+## What confused me
+- Key concepts to review before moving to more advanced Windows topics
+- Networking fundamentals as they relate to Windows
+- Differences between Fundamentals 1 and 2
