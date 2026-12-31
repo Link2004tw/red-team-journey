@@ -14,15 +14,15 @@ tags:
 status: published
 ---
 
-## What I learned
+<h2>What I learned</h2>
 
 The tool `dirb` enumerates a website to get hidden pages.
 
-## What confused me
+<h2>What confused me</h2>
 
 —
 
-## Commands tried (generic, no flags)
+<h2>Commands tried (generic, no flags)</h2>
 
 ```
 dirb {website-url}

@@ -41,4 +41,7 @@ Roadmap goal (January): explain a full TCP/HTTP exchange and scan a box with Nma
 - [ ] Linux Fundamentals 3 P
 - [x] Windows Fundamentals 1 ✅ 2026-12-31
 - [x] Windows Fundamentals 2 ✅ 2026-12-31
-- [ ] Windows Fundamentals 3
+- [ ] Windows Fundamentals 3 P
+- [ ] Windows Command Line
+- [ ] Windows Powershell 
+- [ ] Linux shell 
