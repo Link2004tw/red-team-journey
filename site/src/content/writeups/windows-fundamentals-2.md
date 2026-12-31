@@ -13,23 +13,23 @@ tags:
 status: published
 ---
 
-## Recon
+<h2>Recon</h2>
 - Overview of Windows fundamentals concepts covered in the room
 - Key tools and commands introduced
 
-## Vulnerability
+<h2>Vulnerability</h2>
 N/A — introductory/fundamentals room
 
-## Exploitation steps
+<h2>Exploitation steps</h2>
 N/A — fundamentals/conceptual room
 
-## Tools
+<h2>Tools</h2>
 - Computer Management (`compmgmt.msc`) — centralized Microsoft Management Console for storage, device manager, disk management, event viewer, and more
 - Run `control /name UserAccountControlSettings` to open User Account Control settings
 - Run `C:\Windows\System32\control.exe /name Microsoft.Troubleshooting` to open the troubleshooting control panel
 - Run `C:\Windows\System32\cmd.exe /k %windir%\system32\ipconfig.exe` to open IP configuration in a persistent command prompt
 
-## Fix / detection
+<h2>Fix / detection</h2>
 - Advanced Windows security concepts
 - Windows permissions and sharing
 - User Account Control (UAC)
@@ -37,7 +37,7 @@ N/A — fundamentals/conceptual room
 - Basic firewall configuration
 - Run `C:\Windows\System32\control.exe /name Microsoft.Troubleshooting` to open the troubleshooting control panel
 
-## What confused me
+<h2>What confused me</h2>
 - Key concepts to review before moving to more advanced Windows topics
 - Networking fundamentals as they relate to Windows
 - Differences between Fundamentals 1 and 2
