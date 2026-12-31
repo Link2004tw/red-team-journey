@@ -13,15 +13,15 @@ tags:
 status: published
 ---
 
-## What I learned
+<h2>What I learned</h2>
 
 Overview of cybersecurity career paths.
 
-## What confused me
+<h2>What confused me</h2>
 
 —
 
-## Commands tried (generic, no flags)
+<h2>Commands tried (generic, no flags)</h2>
 
 —
 
