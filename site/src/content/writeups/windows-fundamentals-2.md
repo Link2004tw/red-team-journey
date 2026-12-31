@@ -27,6 +27,7 @@ N/A — fundamentals/conceptual room
 - Advanced Windows security concepts
 - Windows permissions and sharing
 - User Account Control (UAC)
+- Run `control /name UserAccountControlSettings` to open User Account Control settings
 - Basic firewall configuration
 - Run `C:\Windows\System32\control.exe /name Microsoft.Troubleshooting` to open the troubleshooting control panel
 
