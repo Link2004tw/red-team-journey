@@ -27,6 +27,7 @@ N/A — fundamentals/conceptual room
 - Computer Management (`compmgmt.msc`) — centralized Microsoft Management Console for storage, device manager, disk management, event viewer, and more
 - Run `control /name UserAccountControlSettings` to open User Account Control settings
 - Run `C:\Windows\System32\control.exe /name Microsoft.Troubleshooting` to open the troubleshooting control panel
+- Run `C:\Windows\System32\cmd.exe /k %windir%\system32\ipconfig.exe` to open IP configuration in a persistent command prompt
 
 ## Fix / detection
 - Advanced Windows security concepts
